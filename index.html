@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#131613">
+<meta name="description" content="O CarBoom Beta é um gel à base de carboidratos, formulado a partir da combinação de maltodextrina e frutose, apresentado em um formato prático para consumo durante atividades que demandam alimentação para reposição energética.">
+<title>CarBoom Beta</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;0,700;1,700;1,800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="carrossel.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#principal">Pular para conteúdo</a>
+<header class="bar"><div class="shell bar-inner">
+<a class="brand" href="#" aria-label="CarBoom, início"><svg viewBox="0 0 57 29" aria-hidden="true"><path d="M1 25l12-7 1-8 11 5L34 1l4 14 15-4-6 10 9 3-17 2 4-6-8 4-2-9-6 10-10-4-2 4z" fill="currentColor"/></svg><span>CAR<strong>BOOM</strong></span><span class="brand-gel">GEL</span></a>
+<nav aria-label="Navegação principal"><a href="#sabores">Sabores</a><a href="#formula">Fórmula</a><a class="nav-about" href="#nutricao">Informação nutricional</a></nav>
+<a class="header-cta" href="#contato">Contato</a>
+</div></header>
+<main id="principal">
+<section class="hero" aria-labelledby="titulo"><div class="shell hero-grid">
+<div class="hero-copy"><p class="kicker"><span></span> GEL DE CARBOIDRATOS</p>
+<h1 id="titulo">CarBoom<br><em>Beta</em></h1>
+<p class="intro">O CarBoom Beta é um gel à base de carboidratos, formulado a partir da combinação de maltodextrina e frutose, apresentado em um formato prático para consumo durante atividades que demandam alimentação para reposição energética.</p>
+<a class="button" href="#sabores">Conhecer os sabores</a></div>
+<div class="hero-art" aria-label="Sachês CarBoom nos sabores Água de Coco, Limão e Uva" role="img">
+<span class="ghost" aria-hidden="true">BOOM</span>
+<svg class="routes" viewBox="0 0 640 520" aria-hidden="true"><ellipse cx="318" cy="265" rx="295" ry="158" transform="rotate(-20 318 265)"/><ellipse cx="318" cy="265" rx="212" ry="191" transform="rotate(-20 318 265)"/><path d="M79 400 539 102M169 468 606 183" /></svg>
+<span class="pack p-left" data-pack="coco" aria-hidden="true"></span><span class="pack p-right" data-pack="uva" aria-hidden="true"></span><span class="pack p-main" data-pack="limao" aria-hidden="true"></span>
+<span class="art-caption" aria-hidden="true">CARBOOM GEL <i></i> MALTO + FRUTOSE</span>
+</div>
+</div></section>
+<div class="strip"><div class="shell metrics" aria-label="Dados do sachê de 75 gramas"><div><strong>50 g</strong><span>de carboidratos</span></div><div><strong>10:8</strong><span>malto : frutose</span></div><div><strong>250 mg</strong><span>de sódio</span></div><div><strong>75 g</strong><span>por sachê</span></div></div></div>
+<section id="sabores" class="flavors" aria-labelledby="sabores-titulo"><div class="shell">
+<p class="kicker light-label"><span></span> A LINHA CARBOOM</p>
+<h2 id="sabores-titulo">Sabores</h2>
+<div class="carousel" aria-label="Sabores CarBoom" aria-roledescription="carrossel" role="region" tabindex="0" data-carousel>
+<div class="stage" id="flavor-panel" style="--accent:#d9e8a1">
+<div class="stage-copy"><p class="counter" id="flavor-counter">03 / 06</p><h3 id="flavor-name">Limão</h3><p>Por sachê (75 g)</p></div>
+<div class="stage-art" aria-hidden="true"><span class="stage-mark">CB</span><span class="orbit"></span><span class="pack stage-pack" id="flavor-pack" data-pack="limao"></span></div>
+</div>
+<div class="controls">
+<div class="flavor-buttons" aria-label="Escolher um sabor"><button type="button" data-index="0" aria-pressed="false">Abacaxi</button><button type="button" data-index="1" aria-pressed="false">Água de Coco</button><button type="button" data-index="2" aria-pressed="true">Limão</button><button type="button" data-index="3" aria-pressed="false">Morango</button><button type="button" data-index="4" aria-pressed="false">Neutro</button><button type="button" data-index="5" aria-pressed="false">Uva</button></div>
+<div class="arrows"><button type="button" data-step="-1" aria-label="Sabor anterior" title="Sabor anterior"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg></button><button type="button" data-step="1" aria-label="Próximo sabor" title="Próximo sabor"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div>
+</div>
+<p class="sr" role="status" id="flavor-status"></p>
+<noscript><p>Sabores: Abacaxi, Água de Coco, Limão, Morango, Neutro e Uva.</p></noscript>
+</div></div></section>
+<section id="formula" class="formula" aria-labelledby="formula-titulo"><div class="shell formula-grid">
+<div><p class="kicker"><span></span> CarBoom Beta</p><h2 id="formula-titulo">Maltodextrina<br><em>e frutose</em></h2>
+<p>Cada sachê de 75 g fornece 50 g de carboidratos e 250 mg de sódio, e cada sachê de 38 g fornece 25 g de carboidratos e 125 mg de sódio, numa proporção de 10:8, composição amplamente utilizada em produtos destinados à ingestão ao longo de atividades físicas prolongadas.</p>
+<p>A formulação do CarBoom Beta baseia-se no conceito de carboidratos multitransportáveis, que consiste na utilização de diferentes fontes de carboidratos absorvidas por vias distintas no intestino.</p>
+<p>Estudos científicos demonstram que, durante exercícios prolongados, a ingestão de carboidratos que utilizam diferentes transportadores intestinais é a única estratégia capaz de elevar a taxa de absorção e oxidação de carboidratos exógenos para valores superiores a 60 g por hora.</p>
+<p>Por esse motivo, a literatura científica é consistente ao indicar que a combinação de diferentes fontes de carboidratos é essencial quando se busca aumentar a disponibilidade energética ao longo do tempo.</p></div>
+<div><details open><summary>Maltodextrina</summary><p>A maltodextrina é absorvida no intestino por meio do transportador SGLT-1, sendo rapidamente convertida em glicose. Apresenta alto índice glicêmico, promovendo rápida elevação da glicose sanguínea e fornecimento energético imediato. Além disso, possui rápido esvaziamento gástrico, em função do seu elevado peso molecular e baixa osmolaridade, característica que favorece a digestão e contribui para a redução do risco de desconfortos gastrointestinais.</p></details>
+<details><summary>Frutose</summary><p>A frutose é absorvida no intestino através do transportador GLUT5, distinto daquele utilizado por outros carboidratos. Após a absorção, é transportada do intestino para o fígado via GLUT2, contribuindo para a reposição das reservas hepáticas de glicogênio, frequentemente reduzidas durante esforços físicos prolongados. Sua absorção ocorre de forma mais gradual, proporcionando uma liberação energética progressiva ao longo do tempo.</p></details>
+<details><summary>Sinergia dos carboidratos</summary><p>A associação entre maltodextrina e frutose permite ao organismo digerir e assimilar maiores quantidades de carboidratos por hora, ao mesmo tempo em que contribui para a redução do risco de distúrbios gastrointestinais. Essa estratégia de formulação é amplamente utilizada em produtos destinados à reposição energética durante exercícios de longa duração.</p></details>
+<p>Ingredientes: Maltodextrina, água, frutose, cloreto de sódio, ácido cítrico, aroma idêntico ao natural, benzoato de sódio, sorbato de potássio.</p><p>Conservação do produto: conservar em local fresco, seco e ao abrigo da luz. Vida útil: 6 meses.</p></div></div></section>
+<section id="nutricao" class="origin" aria-labelledby="nutricao-titulo"><div class="shell"><h2 id="nutricao-titulo">Informação<br><em>nutricional</em></h2>
+<p>Considerando os Valores Diários (VD) da rotulagem nutricional brasileira para adultos (2.000 kcal, 300 g de carboidratos, 50 g de açúcares adicionados e 2.000 mg de sódio):</p>
+<div class="origin-grid"><div><h3>⚡ CarBoom Beta – 50 g</h3><p>Por sachê (75 g)</p><ul><li>200 kcal – 10% VD</li><li>50 g de carboidratos (malto + frutose 10:8) – 17% VD</li><li>22 g de açúcares adicionados (frutose) – 44% VD</li><li>250 mg de sódio – 13% VD</li><li>Não contém glúten.</li></ul></div>
+<div><h3>⚡ CarBoom Beta – 25 g</h3><p>Por sachê (37,5 g)</p><ul><li>100 kcal – 5% VD</li><li>25 g de carboidratos (malto + frutose 10:8) – 8% VD</li><li>11 g de açúcares adicionados (frutose) – 22% VD</li><li>125 mg de sódio – 6% VD</li><li>Não contém glúten.</li></ul></div></div>
+<p>Produto dispensado de obrigatoriedade de registro conforme RDC Anvisa 240/2018.</p></div></section>
+</main>
+<footer id="contato"><div class="shell foot-grid"><div><p class="kicker"><span></span> Contato</p><h2>CAR<em>BOOM.</em></h2></div><div><a class="button" href="mailto:carboomgel@gmail.com">carboomgel@gmail.com</a><p>CNPJ: 66.622.828/0001-90</p></div></div><div class="shell foot-end">CarBoom Gel <a href="#">Voltar ao topo</a></div></footer>
+</body></html>
